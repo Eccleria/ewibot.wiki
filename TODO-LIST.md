@@ -4,3 +4,4 @@ TODO
 - add messageCount function and command.
 - add the possibility to not write the year of the birthday
 - add the reminder db save in order to recreate them if the bot crash
+- add readme
