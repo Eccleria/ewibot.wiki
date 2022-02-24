@@ -9,4 +9,4 @@ TODO
 - add reminder ability to ping multiple people.
 
 FIX
-- fix unability to cancel reminder from MP.
+- investigate unability to cancel reminder from MP.
