@@ -5,7 +5,6 @@ TODO
 - add the possibility to not write the year of the birthday.
 - add the reminder db save in order to recreate them if the bot crash.
 - add readme.
-- add concrete option.
 - add reminder ability to ping multiple people.
 
 FIX
